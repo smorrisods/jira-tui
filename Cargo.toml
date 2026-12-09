@@ -65,7 +65,7 @@ spellbook = "0.4"
 # Terminal image rendering for the attachment picker preview (`images`
 # feature — see issue #130): Kitty/Sixel/iTerm2 graphics protocols with a
 # Unicode half-block fallback, picked at runtime via capability detection.
-ratatui-image = { version = "11", optional = true, default-features = false, features = ["crossterm"] }
+ratatui-image = { version = "12", optional = true, default-features = false, features = ["crossterm"] }
 # Image decoding backing `ratatui-image`'s previews. Not redundant with
 # `ratatui-image`'s own `image` dependency: that crate only requests the
 # `png` decoder for itself (`default-features = false, features = ["png"]`
